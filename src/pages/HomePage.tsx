@@ -120,7 +120,7 @@ export function HomePage() {
         <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-3 px-4 py-4">
           <div className="flex items-center gap-2 font-semibold">
             <BookOpen className="h-5 w-5" />
-            AiBooks
+            BooksStore
           </div>
           <div className="relative ml-auto flex flex-1 basis-48 items-center">
             <Search className="pointer-events-none absolute left-2 h-4 w-4 text-zinc-400" />
